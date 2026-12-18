@@ -1,0 +1,102 @@
+{
+  "stream_start": "2026-11-14T19:00:00-05:00",
+  "stream_end_exclusive": "2026-11-14T22:00:00-05:00",
+  "currency": "USD",
+  "basis": "Completed orders only. GMV equals gross less line discounts.",
+  "audit": {
+    "input_rows": 2002,
+    "test_rows_removed": 1,
+    "duplicate_rows_removed": 1,
+    "quantities_imputed": 1,
+    "unique_orders": 2000
+  },
+  "completed": {
+    "orders": 1801,
+    "units": 2586,
+    "gross": 43023.0,
+    "discount": 892.55,
+    "gmv": 42130.45
+  },
+  "refunded": {
+    "orders": 88,
+    "units": 146,
+    "gross": 2614.0,
+    "discount": 31.4,
+    "gmv": 2582.6
+  },
+  "cancelled": {
+    "orders": 111,
+    "units": 154,
+    "gross": 2572.0,
+    "discount": 52.1,
+    "gmv": 2519.9
+  },
+  "aov": 23.39,
+  "hourly_gmv": {
+    "19:00": 14283.8,
+    "20:00": 16051.75,
+    "21:00": 11794.9
+  },
+  "peak": {
+    "start": "20:30",
+    "end": "20:40",
+    "orders": 152,
+    "units": 211,
+    "gross": 3411.0,
+    "discount": 191.45,
+    "gmv": 3219.55
+  },
+  "low": {
+    "start": "19:00",
+    "end": "19:10",
+    "orders": 63,
+    "units": 88,
+    "gross": 1482.0,
+    "discount": 13.5,
+    "gmv": 1468.5
+  },
+  "top_three": [
+    {
+      "rank": 1,
+      "product_id": "P101",
+      "product_name": "Watercolor Pan Kit",
+      "orders": 312,
+      "units": 440,
+      "gross": 12320.0,
+      "discount": 177.8,
+      "gmv": 12142.2
+    },
+    {
+      "rank": 2,
+      "product_id": "P100",
+      "product_name": "Glitter Gel Pen Set (24 ct)",
+      "orders": 375,
+      "units": 533,
+      "gross": 6396.0,
+      "discount": 96.6,
+      "gmv": 6299.4
+    },
+    {
+      "rank": 3,
+      "product_id": "P103",
+      "product_name": "Mini Easel Bundle",
+      "orders": 127,
+      "units": 187,
+      "gross": 6358.0,
+      "discount": 71.4,
+      "gmv": 6286.6
+    }
+  ],
+  "p107": {
+    "20:30-20:50": {
+      "orders": 62,
+      "discounted": 55,
+      "gmv": 1164.8
+    },
+    "other_blocks": {
+      "orders": 127,
+      "discounted": 10,
+      "gmv": 2842.4
+    }
+  }
+}

@@ -1,0 +1,7 @@
+/data/*
+!/data/.gitkeep
+kamp-live-orders-sample*.csv
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
